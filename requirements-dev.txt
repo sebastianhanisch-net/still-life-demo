@@ -1,0 +1,6 @@
+-r requirements.txt
+pytest>=8.0
+# Löser und Relaxation nur für Gegenproben und das Erzeugerskript tools/stl_make_tables.py (nie in der App); Versionen der gemessenen Tabellen
+ortools==9.15.6755
+highspy==1.16.1
+scipy==1.18.1

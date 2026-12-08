@@ -1,0 +1,3795 @@
+{
+ "meta": {
+  "stand": "2026-12-08",
+  "python": "3.14.6",
+  "plattform": "Windows-11-10.0.26300-SP0",
+  "ortools": "9.15.6755",
+  "scipy": "1.18.1",
+  "numpy": "2.5.3",
+  "highspy": "1.16.1"
+ },
+ "literatur": {
+  "stufe": "K (Kurzfassung der OEIS-Seite A055397 gelesen, vor Veröffentlichung am Original prüfen)",
+  "a": {
+   "1": 0,
+   "2": 4,
+   "3": 6,
+   "4": 8,
+   "5": 16,
+   "6": 18,
+   "7": 28,
+   "8": 36,
+   "9": 43,
+   "10": 54,
+   "11": 64,
+   "12": 76,
+   "20": 210,
+   "30": 467
+  }
+ },
+ "dp": {
+  "A": {
+   "1": {
+    "max": 0,
+    "count": 1,
+    "seconds": 0.0
+   },
+   "2": {
+    "max": 4,
+    "count": 1,
+    "seconds": 0.0
+   },
+   "3": {
+    "max": 6,
+    "count": 2,
+    "seconds": 0.0
+   },
+   "4": {
+    "max": 8,
+    "count": 3,
+    "seconds": 0.0
+   },
+   "5": {
+    "max": 16,
+    "count": 1,
+    "seconds": 0.0
+   },
+   "6": {
+    "max": 18,
+    "count": 48,
+    "seconds": 0.02
+   },
+   "7": {
+    "max": 28,
+    "count": 2,
+    "seconds": 0.08
+   },
+   "8": {
+    "max": 36,
+    "count": 1,
+    "seconds": 0.6
+   },
+   "9": {
+    "max": 43,
+    "count": 76,
+    "seconds": 6.26
+   }
+  },
+  "B": {
+   "1": {
+    "max": 0,
+    "count": 1,
+    "seconds": 0.0
+   },
+   "2": {
+    "max": 4,
+    "count": 1,
+    "seconds": 0.0
+   },
+   "3": {
+    "max": 6,
+    "count": 2,
+    "seconds": 0.0
+   },
+   "4": {
+    "max": 12,
+    "count": 1,
+    "seconds": 0.0
+   },
+   "5": {
+    "max": 16,
+    "count": 1,
+    "seconds": 0.01
+   },
+   "6": {
+    "max": 24,
+    "count": 1,
+    "seconds": 0.02
+   },
+   "7": {
+    "max": 30,
+    "count": 48,
+    "seconds": 0.07
+   },
+   "8": {
+    "max": 40,
+    "count": 1,
+    "seconds": 0.53
+   },
+   "9": {
+    "max": 48,
+    "count": 620,
+    "seconds": 6.05
+   }
+  }
+ },
+ "lp": {
+  "4": {
+   "lp": 12.75,
+   "lp_b": 12.75,
+   "wurzel": 9.0
+  },
+  "5": {
+   "lp": 19.0427,
+   "lp_b": 19.0427,
+   "wurzel": 16.0
+  },
+  "6": {
+   "lp": 26.8001,
+   "lp_b": 26.8001,
+   "wurzel": 22.0
+  },
+  "7": {
+   "lp": 35.6424,
+   "lp_b": 35.6424,
+   "wurzel": 30.0
+  },
+  "8": {
+   "lp": 45.8144,
+   "lp_b": 45.8144,
+   "wurzel": 39.0
+  },
+  "9": {
+   "lp": 57.1468,
+   "lp_b": 57.1468,
+   "wurzel": 49.0
+  },
+  "10": {
+   "lp": 69.7431,
+   "lp_b": 69.7431,
+   "wurzel": 61.0
+  },
+  "11": {
+   "lp": 83.5495,
+   "lp_b": 83.5495,
+   "wurzel": null
+  },
+  "12": {
+   "lp": 98.5948,
+   "lp_b": 98.5948,
+   "wurzel": null
+  }
+ },
+ "greedy": {
+  "4": {
+   "runs": 40,
+   "mean": 8.0,
+   "max": 8,
+   "values": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  "5": {
+   "runs": 40,
+   "mean": 8.0,
+   "max": 8,
+   "values": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  "6": {
+   "runs": 40,
+   "mean": 8.3,
+   "max": 12,
+   "values": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    12,
+    8,
+    12,
+    8,
+    8,
+    12,
+    8,
+    8,
+    8,
+    8,
+    8
+   ]
+  },
+  "7": {
+   "runs": 40,
+   "mean": 12.6,
+   "max": 16,
+   "values": [
+    16,
+    12,
+    12,
+    14,
+    12,
+    8,
+    14,
+    14,
+    8,
+    14,
+    12,
+    14,
+    14,
+    16,
+    14,
+    12,
+    12,
+    14,
+    14,
+    12,
+    14,
+    12,
+    8,
+    8,
+    12,
+    8,
+    12,
+    12,
+    16,
+    14,
+    14,
+    8,
+    14,
+    12,
+    12,
+    12,
+    14,
+    12,
+    16,
+    16
+   ]
+  },
+  "8": {
+   "runs": 40,
+   "mean": 19.6,
+   "max": 24,
+   "values": [
+    22,
+    24,
+    22,
+    19,
+    20,
+    22,
+    14,
+    16,
+    22,
+    20,
+    22,
+    14,
+    20,
+    20,
+    16,
+    16,
+    24,
+    20,
+    24,
+    16,
+    19,
+    16,
+    24,
+    22,
+    16,
+    16,
+    22,
+    16,
+    20,
+    24,
+    14,
+    24,
+    20,
+    16,
+    22,
+    24,
+    24,
+    16,
+    16,
+    20
+   ]
+  },
+  "9": {
+   "runs": 40,
+   "mean": 25.05,
+   "max": 28,
+   "values": [
+    26,
+    27,
+    22,
+    22,
+    26,
+    26,
+    26,
+    27,
+    26,
+    26,
+    24,
+    26,
+    22,
+    26,
+    26,
+    22,
+    26,
+    26,
+    28,
+    27,
+    27,
+    28,
+    20,
+    22,
+    28,
+    20,
+    28,
+    26,
+    28,
+    27,
+    22,
+    22,
+    22,
+    27,
+    26,
+    22,
+    26,
+    26,
+    26,
+    22
+   ]
+  },
+  "10": {
+   "runs": 40,
+   "mean": 30.25,
+   "max": 34,
+   "values": [
+    33,
+    30,
+    30,
+    30,
+    28,
+    32,
+    26,
+    32,
+    28,
+    30,
+    30,
+    32,
+    30,
+    33,
+    31,
+    32,
+    32,
+    30,
+    32,
+    26,
+    32,
+    34,
+    30,
+    30,
+    28,
+    28,
+    32,
+    30,
+    30,
+    30,
+    32,
+    28,
+    30,
+    32,
+    28,
+    32,
+    30,
+    30,
+    30,
+    27
+   ]
+  },
+  "11": {
+   "runs": 40,
+   "mean": 34.12,
+   "max": 40,
+   "values": [
+    32,
+    32,
+    32,
+    36,
+    34,
+    35,
+    34,
+    32,
+    32,
+    40,
+    32,
+    34,
+    35,
+    32,
+    36,
+    39,
+    35,
+    40,
+    32,
+    36,
+    38,
+    32,
+    32,
+    32,
+    34,
+    32,
+    36,
+    32,
+    36,
+    34,
+    32,
+    32,
+    32,
+    32,
+    32,
+    38,
+    38,
+    32,
+    32,
+    37
+   ]
+  },
+  "12": {
+   "runs": 40,
+   "mean": 39.65,
+   "max": 47,
+   "values": [
+    39,
+    40,
+    42,
+    36,
+    40,
+    40,
+    42,
+    45,
+    42,
+    40,
+    41,
+    39,
+    36,
+    36,
+    44,
+    44,
+    41,
+    41,
+    45,
+    36,
+    40,
+    40,
+    40,
+    44,
+    38,
+    40,
+    40,
+    40,
+    40,
+    32,
+    47,
+    36,
+    36,
+    36,
+    38,
+    40,
+    36,
+    36,
+    36,
+    42
+   ]
+  }
+ },
+ "klauseln": {
+  "je_zelle": 134,
+  "belegungen": 512,
+  "erfuellend": 284,
+  "abweichungen": 0
+ },
+ "milp_klein": {
+  "A4": 8,
+  "A5": 16,
+  "A6": 18,
+  "B4": 12,
+  "B5": 16,
+  "B6": 24
+ },
+ "bibliothek_stuecke": 35,
+ "loeser": [
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 4,
+   "loeser": "highs",
+   "seed": 0,
+   "tlim": 170,
+   "status": "Optimal",
+   "proven": true,
+   "value": 8,
+   "bound": 8.0,
+   "seconds": 0.03,
+   "events": [
+    [
+     0.002,
+     0
+    ],
+    [
+     0.011,
+     8
+    ]
+   ],
+   "first_lit_s": 0.011,
+   "verified": true,
+   "grid": ".##.\n#..#\n#..#\n.##.",
+   "nodes": 1,
+   "stand": "2026-12-08 13:49"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 4,
+   "loeser": "cpsat",
+   "seed": 0,
+   "tlim": 170,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 8,
+   "bound": 8.0,
+   "seconds": 0.008,
+   "events": [
+    [
+     0.006,
+     6
+    ],
+    [
+     0.007,
+     8
+    ]
+   ],
+   "first_lit_s": 0.007,
+   "verified": true,
+   "grid": "..##\n.#.#\n#.#.\n##..",
+   "conflicts": 188,
+   "stand": "2026-12-08 13:49"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 4,
+   "loeser": "cpsat_lin2",
+   "seed": 0,
+   "tlim": 170,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 8,
+   "bound": 8.0,
+   "seconds": 0.013,
+   "events": [
+    [
+     0.005,
+     6
+    ],
+    [
+     0.007,
+     7
+    ],
+    [
+     0.01,
+     8
+    ]
+   ],
+   "first_lit_s": 0.01,
+   "verified": true,
+   "grid": "##..\n#.#.\n.#.#\n..##",
+   "conflicts": 51,
+   "stand": "2026-12-08 13:49"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 5,
+   "loeser": "highs",
+   "seed": 0,
+   "tlim": 170,
+   "status": "Optimal",
+   "proven": true,
+   "value": 16,
+   "bound": 16.0,
+   "seconds": 0.014,
+   "events": [
+    [
+     0.002,
+     0
+    ],
+    [
+     0.011,
+     16
+    ]
+   ],
+   "first_lit_s": 0.011,
+   "verified": true,
+   "grid": "##.##\n##.##\n.....\n##.##\n##.##",
+   "nodes": 1,
+   "stand": "2026-12-08 13:49"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 5,
+   "loeser": "cpsat",
+   "seed": 0,
+   "tlim": 170,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 16,
+   "bound": 16.0,
+   "seconds": 0.007,
+   "events": [
+    [
+     0.005,
+     16
+    ]
+   ],
+   "first_lit_s": 0.005,
+   "verified": true,
+   "grid": "##.##\n##.##\n.....\n##.##\n##.##",
+   "conflicts": 302,
+   "stand": "2026-12-08 13:49"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 5,
+   "loeser": "cpsat_lin2",
+   "seed": 0,
+   "tlim": 170,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 16,
+   "bound": 16.0,
+   "seconds": 0.007,
+   "events": [
+    [
+     0.005,
+     16
+    ]
+   ],
+   "first_lit_s": 0.005,
+   "verified": true,
+   "grid": "##.##\n##.##\n.....\n##.##\n##.##",
+   "conflicts": 0,
+   "stand": "2026-12-08 13:49"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 6,
+   "loeser": "highs",
+   "seed": 0,
+   "tlim": 170,
+   "status": "Optimal",
+   "proven": true,
+   "value": 18,
+   "bound": 18.0,
+   "seconds": 0.699,
+   "events": [
+    [
+     0.004,
+     0
+    ],
+    [
+     0.018,
+     18
+    ]
+   ],
+   "first_lit_s": 0.018,
+   "verified": true,
+   "grid": "##.##.\n.#.##.\n.#....\n..###.\n#.#..#\n##..##",
+   "nodes": 490,
+   "stand": "2026-12-08 13:49"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 6,
+   "loeser": "cpsat",
+   "seed": 0,
+   "tlim": 170,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 18,
+   "bound": 18.0,
+   "seconds": 0.166,
+   "events": [
+    [
+     0.008,
+     18
+    ]
+   ],
+   "first_lit_s": 0.008,
+   "verified": true,
+   "grid": "#..#..\n####..\n....##\n##..#.\n#.#.#.\n.##.##",
+   "conflicts": 7453,
+   "stand": "2026-12-08 13:49"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 6,
+   "loeser": "cpsat_lin2",
+   "seed": 0,
+   "tlim": 170,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 18,
+   "bound": 18.0,
+   "seconds": 0.268,
+   "events": [
+    [
+     0.025,
+     15
+    ],
+    [
+     0.033,
+     17
+    ],
+    [
+     0.041,
+     18
+    ]
+   ],
+   "first_lit_s": 0.041,
+   "verified": true,
+   "grid": "##.##.\n##.#.#\n....##\n......\n##..##\n##..##",
+   "conflicts": 1083,
+   "stand": "2026-12-08 13:49"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 7,
+   "loeser": "highs",
+   "seed": 0,
+   "tlim": 170,
+   "status": "Optimal",
+   "proven": true,
+   "value": 28,
+   "bound": 28.0,
+   "seconds": 0.225,
+   "events": [
+    [
+     0.004,
+     0
+    ],
+    [
+     0.015,
+     28
+    ]
+   ],
+   "first_lit_s": 0.015,
+   "verified": true,
+   "grid": "#.##.##\n##.#.#.\n...#..#\n###.###\n#..#...\n.#.#.##\n##.##.#",
+   "nodes": 1,
+   "stand": "2026-12-08 13:49"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 7,
+   "loeser": "cpsat",
+   "seed": 0,
+   "tlim": 170,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 28,
+   "bound": 28.0,
+   "seconds": 0.821,
+   "events": [
+    [
+     0.01,
+     27
+    ],
+    [
+     0.226,
+     28
+    ]
+   ],
+   "first_lit_s": 0.226,
+   "verified": true,
+   "grid": "##.##.#\n.#.#.##\n#..#...\n###.###\n...#..#\n##.#.#.\n#.##.##",
+   "conflicts": 33092,
+   "stand": "2026-12-08 13:49"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 7,
+   "loeser": "cpsat_lin2",
+   "seed": 0,
+   "tlim": 170,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 28,
+   "bound": 28.0,
+   "seconds": 0.072,
+   "events": [
+    [
+     0.013,
+     27
+    ],
+    [
+     0.021,
+     28
+    ]
+   ],
+   "first_lit_s": 0.021,
+   "verified": true,
+   "grid": "##.##.#\n.#.#.##\n#..#...\n###.###\n...#..#\n##.#.#.\n#.##.##",
+   "conflicts": 53,
+   "stand": "2026-12-08 13:49"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 8,
+   "loeser": "highs",
+   "seed": 0,
+   "tlim": 170,
+   "status": "Optimal",
+   "proven": true,
+   "value": 36,
+   "bound": 36.0,
+   "seconds": 4.665,
+   "events": [
+    [
+     0.008,
+     0
+    ],
+    [
+     0.03,
+     33
+    ],
+    [
+     1.691,
+     35
+    ],
+    [
+     3.686,
+     36
+    ]
+   ],
+   "first_lit_s": 3.686,
+   "verified": true,
+   "grid": "##.##.##\n##.##.##\n........\n##.##.##\n##.##.##\n........\n##.##.##\n##.##.##",
+   "nodes": 1524,
+   "stand": "2026-12-08 13:49"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 8,
+   "loeser": "highs",
+   "seed": 1,
+   "tlim": 170,
+   "status": "Optimal",
+   "proven": true,
+   "value": 36,
+   "bound": 36.0,
+   "seconds": 4.232,
+   "events": [
+    [
+     0.007,
+     0
+    ],
+    [
+     0.028,
+     34
+    ],
+    [
+     2.75,
+     36
+    ]
+   ],
+   "first_lit_s": 2.75,
+   "verified": true,
+   "grid": "##.##.##\n##.##.##\n........\n##.##.##\n##.##.##\n........\n##.##.##\n##.##.##",
+   "nodes": 1463,
+   "stand": "2026-12-08 13:49"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 8,
+   "loeser": "highs",
+   "seed": 2,
+   "tlim": 170,
+   "status": "Optimal",
+   "proven": true,
+   "value": 36,
+   "bound": 36.0,
+   "seconds": 5.913,
+   "events": [
+    [
+     0.005,
+     0
+    ],
+    [
+     0.042,
+     32
+    ],
+    [
+     0.768,
+     34
+    ],
+    [
+     3.302,
+     35
+    ],
+    [
+     4.9,
+     36
+    ]
+   ],
+   "first_lit_s": 4.9,
+   "verified": true,
+   "grid": "##.##.##\n##.##.##\n........\n##.##.##\n##.##.##\n........\n##.##.##\n##.##.##",
+   "nodes": 2278,
+   "stand": "2026-12-08 13:49"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 8,
+   "loeser": "cpsat",
+   "seed": 0,
+   "tlim": 170,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 36,
+   "bound": 36.0,
+   "seconds": 13.342,
+   "events": [
+    [
+     0.021,
+     22
+    ],
+    [
+     0.023,
+     26
+    ],
+    [
+     0.023,
+     28
+    ],
+    [
+     0.023,
+     30
+    ],
+    [
+     0.032,
+     31
+    ],
+    [
+     0.084,
+     33
+    ],
+    [
+     0.648,
+     35
+    ],
+    [
+     4.876,
+     36
+    ]
+   ],
+   "first_lit_s": 4.876,
+   "verified": true,
+   "grid": "##.##.##\n##.##.##\n........\n##.##.##\n##.##.##\n........\n##.##.##\n##.##.##",
+   "conflicts": 355306,
+   "stand": "2026-12-08 13:49"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 8,
+   "loeser": "cpsat",
+   "seed": 1,
+   "tlim": 170,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 36,
+   "bound": 36.0,
+   "seconds": 13.422,
+   "events": [
+    [
+     0.014,
+     22
+    ],
+    [
+     0.015,
+     26
+    ],
+    [
+     0.015,
+     28
+    ],
+    [
+     0.015,
+     30
+    ],
+    [
+     0.02,
+     31
+    ],
+    [
+     0.067,
+     33
+    ],
+    [
+     0.584,
+     35
+    ],
+    [
+     9.319,
+     36
+    ]
+   ],
+   "first_lit_s": 9.319,
+   "verified": true,
+   "grid": "##.##.##\n##.##.##\n........\n##.##.##\n##.##.##\n........\n##.##.##\n##.##.##",
+   "conflicts": 355577,
+   "stand": "2026-12-08 13:50"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 8,
+   "loeser": "cpsat",
+   "seed": 2,
+   "tlim": 170,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 36,
+   "bound": 36.0,
+   "seconds": 13.52,
+   "events": [
+    [
+     0.016,
+     22
+    ],
+    [
+     0.017,
+     26
+    ],
+    [
+     0.017,
+     28
+    ],
+    [
+     0.017,
+     30
+    ],
+    [
+     0.023,
+     31
+    ],
+    [
+     0.07,
+     33
+    ],
+    [
+     0.564,
+     35
+    ],
+    [
+     9.099,
+     36
+    ]
+   ],
+   "first_lit_s": 9.099,
+   "verified": true,
+   "grid": "##.##.##\n##.##.##\n........\n##.##.##\n##.##.##\n........\n##.##.##\n##.##.##",
+   "conflicts": 363107,
+   "stand": "2026-12-08 13:50"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 8,
+   "loeser": "cpsat_lin2",
+   "seed": 0,
+   "tlim": 170,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 36,
+   "bound": 36.0,
+   "seconds": 0.79,
+   "events": [
+    [
+     0.02,
+     36
+    ]
+   ],
+   "first_lit_s": 0.02,
+   "verified": true,
+   "grid": "##.##.##\n##.##.##\n........\n##.##.##\n##.##.##\n........\n##.##.##\n##.##.##",
+   "conflicts": 1178,
+   "stand": "2026-12-08 13:50"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 8,
+   "loeser": "cpsat_lin2",
+   "seed": 1,
+   "tlim": 170,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 36,
+   "bound": 36.0,
+   "seconds": 0.823,
+   "events": [
+    [
+     0.021,
+     36
+    ]
+   ],
+   "first_lit_s": 0.021,
+   "verified": true,
+   "grid": "##.##.##\n##.##.##\n........\n##.##.##\n##.##.##\n........\n##.##.##\n##.##.##",
+   "conflicts": 1202,
+   "stand": "2026-12-08 13:50"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 8,
+   "loeser": "cpsat_lin2",
+   "seed": 2,
+   "tlim": 170,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 36,
+   "bound": 36.0,
+   "seconds": 0.865,
+   "events": [
+    [
+     0.021,
+     36
+    ]
+   ],
+   "first_lit_s": 0.021,
+   "verified": true,
+   "grid": "##.##.##\n##.##.##\n........\n##.##.##\n##.##.##\n........\n##.##.##\n##.##.##",
+   "conflicts": 1399,
+   "stand": "2026-12-08 13:50"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 9,
+   "loeser": "highs",
+   "seed": 0,
+   "tlim": 600,
+   "status": "Optimal",
+   "proven": true,
+   "value": 43,
+   "bound": 42.99999999999999,
+   "seconds": 90.665,
+   "events": [
+    [
+     0.008,
+     0
+    ],
+    [
+     0.032,
+     42
+    ],
+    [
+     18.557,
+     43
+    ]
+   ],
+   "first_lit_s": 18.557,
+   "verified": true,
+   "grid": "##.##..##\n.#.#.#..#\n#..#.#.#.\n####.#.##\n.....#...\n######.##\n#.....#.#\n.#.##.#..\n##.##.##.",
+   "nodes": 30274,
+   "stand": "2026-12-08 14:08"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 9,
+   "loeser": "highs",
+   "seed": 1,
+   "tlim": 600,
+   "status": "Optimal",
+   "proven": true,
+   "value": 43,
+   "bound": 43.0,
+   "seconds": 110.414,
+   "events": [
+    [
+     0.008,
+     0
+    ],
+    [
+     0.037,
+     42
+    ],
+    [
+     8.299,
+     43
+    ]
+   ],
+   "first_lit_s": 8.299,
+   "verified": true,
+   "grid": "#.##.##.#\n##.#.#.##\n...#.#...\n####.####\n#.......#\n.#####.#.\n.....#.##\n#.##.#..#\n##.#.##..",
+   "nodes": 31827,
+   "stand": "2026-12-08 14:10"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 9,
+   "loeser": "highs",
+   "seed": 2,
+   "tlim": 600,
+   "status": "Optimal",
+   "proven": true,
+   "value": 43,
+   "bound": 42.999999999999915,
+   "seconds": 78.839,
+   "events": [
+    [
+     0.012,
+     0
+    ],
+    [
+     0.044,
+     41
+    ],
+    [
+     7.067,
+     42
+    ],
+    [
+     33.52,
+     43
+    ]
+   ],
+   "first_lit_s": 33.52,
+   "verified": true,
+   "grid": ".##.##.##\n..##.#.#.\n#....#..#\n#####.###\n.....#...\n####.#.##\n#..#.#.#.\n.#.#.#..#\n##.##..##",
+   "nodes": 24880,
+   "stand": "2026-12-08 14:11"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 9,
+   "loeser": "cpsat",
+   "seed": 0,
+   "tlim": 600,
+   "status": "FEASIBLE",
+   "proven": false,
+   "value": 43,
+   "bound": 81.0,
+   "seconds": 600.042,
+   "events": [
+    [
+     0.029,
+     34
+    ],
+    [
+     0.032,
+     38
+    ],
+    [
+     0.098,
+     40
+    ],
+    [
+     0.882,
+     41
+    ],
+    [
+     1.406,
+     42
+    ],
+    [
+     1.416,
+     43
+    ]
+   ],
+   "first_lit_s": 1.416,
+   "verified": true,
+   "grid": "#.##.##..\n##.#.#..#\n...#.#.##\n####.#.#.\n#....#..#\n.####.###\n.....#...\n#.##.#.##\n##.#.##.#",
+   "conflicts": 4513341,
+   "stand": "2026-12-08 14:21"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 9,
+   "loeser": "cpsat_lin2",
+   "seed": 0,
+   "tlim": 600,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 43,
+   "bound": 43.0,
+   "seconds": 110.352,
+   "events": [
+    [
+     0.091,
+     39
+    ],
+    [
+     0.186,
+     40
+    ],
+    [
+     0.241,
+     41
+    ],
+    [
+     0.753,
+     42
+    ],
+    [
+     12.198,
+     43
+    ]
+   ],
+   "first_lit_s": 12.198,
+   "verified": true,
+   "grid": ".##.##.##\n#.##.#.#.\n#.......#\n.#.######\n##.#.....\n#..#.####\n..##.#..#\n#.#..#.#.\n##..##.##",
+   "conflicts": 62674,
+   "stand": "2026-12-08 14:23"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 9,
+   "loeser": "cpsat_lin2",
+   "seed": 1,
+   "tlim": 600,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 43,
+   "bound": 43.0,
+   "seconds": 124.671,
+   "events": [
+    [
+     0.096,
+     39
+    ],
+    [
+     0.49,
+     40
+    ],
+    [
+     0.996,
+     41
+    ],
+    [
+     3.329,
+     42
+    ],
+    [
+     5.553,
+     43
+    ]
+   ],
+   "first_lit_s": 5.553,
+   "verified": true,
+   "grid": ".##.##.##\n..#.##.#.\n#.#.....#\n##.######\n...#.....\n##.#.####\n.#.#.#..#\n#..#.#.#.\n##..##.##",
+   "conflicts": 71424,
+   "stand": "2026-12-08 14:25"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 9,
+   "loeser": "cpsat_lin2",
+   "seed": 2,
+   "tlim": 600,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 43,
+   "bound": 43.0,
+   "seconds": 102.089,
+   "events": [
+    [
+     0.084,
+     40
+    ],
+    [
+     0.282,
+     41
+    ],
+    [
+     4.076,
+     42
+    ],
+    [
+     11.583,
+     43
+    ]
+   ],
+   "first_lit_s": 11.583,
+   "verified": true,
+   "grid": "##.##..##\n.#.#.#..#\n#..#.#.#.\n####.#.##\n.....#...\n######.##\n#.....#.#\n.#.##.#..\n##.##.##.",
+   "conflicts": 63028,
+   "stand": "2026-12-08 14:27"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 10,
+   "loeser": "highs",
+   "seed": 0,
+   "tlim": 600,
+   "status": "Optimal",
+   "proven": true,
+   "value": 54,
+   "bound": 54.0,
+   "seconds": 304.486,
+   "events": [
+    [
+     0.009,
+     0
+    ],
+    [
+     0.033,
+     53
+    ],
+    [
+     6.868,
+     54
+    ]
+   ],
+   "first_lit_s": 6.868,
+   "verified": true,
+   "grid": "##.#.##.##\n.#.##.#.##\n#.....#...\n##.##.#.##\n.#.##.#.#.\n#.....#..#\n######.###\n......#...\n##.##.#.##\n##.#.##.##",
+   "nodes": 86054,
+   "stand": "2026-12-08 14:32"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 10,
+   "loeser": "cpsat",
+   "seed": 0,
+   "tlim": 600,
+   "status": "FEASIBLE",
+   "proven": false,
+   "value": 54,
+   "bound": 100.0,
+   "seconds": 600.041,
+   "events": [
+    [
+     0.018,
+     53
+    ],
+    [
+     16.287,
+     54
+    ]
+   ],
+   "first_lit_s": 16.287,
+   "verified": true,
+   "grid": "##.##.#..#\n.#.#.#####\n#..#......\n###.###.##\n...#..#.#.\n##..#.#..#\n##.##.####\n...#......\n##.#.##.##\n#.##.##.##",
+   "conflicts": 5658050,
+   "stand": "2026-12-08 14:42"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 10,
+   "loeser": "cpsat_lin2",
+   "seed": 0,
+   "tlim": 600,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 54,
+   "bound": 54.0,
+   "seconds": 198.142,
+   "events": [
+    [
+     0.05,
+     53
+    ],
+    [
+     1.142,
+     54
+    ]
+   ],
+   "first_lit_s": 1.142,
+   "verified": true,
+   "grid": "##.##.##.#\n##.##.#.##\n......#...\n##.##.#.##\n##.#.##.#.\n...#.....#\n###.######\n#..#......\n.#.#.##.##\n##.##.#.##",
+   "conflicts": 91163,
+   "stand": "2026-12-08 14:45"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 11,
+   "loeser": "highs",
+   "seed": 0,
+   "tlim": 600,
+   "status": "Time limit reached",
+   "proven": false,
+   "value": 64,
+   "bound": 70.0,
+   "seconds": 600.023,
+   "events": [
+    [
+     0.008,
+     0
+    ],
+    [
+     0.061,
+     61
+    ],
+    [
+     6.575,
+     62
+    ],
+    [
+     10.895,
+     64
+    ]
+   ],
+   "first_lit_s": 10.895,
+   "verified": true,
+   "grid": "#.##.##..##\n##.#.#..#.#\n...#.#.##..\n##.#.#.#..#\n##.#.#.#.##\n...#.#.#.#.\n##.#.#.#..#\n##.#.#.#.##\n...#.#.#.#.\n##.#.#.#..#\n#.##.##..##",
+   "nodes": 199820,
+   "stand": "2026-12-08 15:04"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 11,
+   "loeser": "cpsat",
+   "seed": 0,
+   "tlim": 600,
+   "status": "FEASIBLE",
+   "proven": false,
+   "value": 64,
+   "bound": 121.0,
+   "seconds": 600.025,
+   "events": [
+    [
+     0.039,
+     52
+    ],
+    [
+     0.041,
+     53
+    ],
+    [
+     0.064,
+     55
+    ],
+    [
+     0.097,
+     56
+    ],
+    [
+     0.267,
+     57
+    ],
+    [
+     0.268,
+     58
+    ],
+    [
+     0.291,
+     59
+    ],
+    [
+     0.473,
+     61
+    ],
+    [
+     1.585,
+     62
+    ],
+    [
+     31.614,
+     63
+    ],
+    [
+     40.055,
+     64
+    ]
+   ],
+   "first_lit_s": 40.055,
+   "verified": true,
+   "grid": "##.##...##.\n##.#.#.#..#\n...#.#.####\n##.#.#.....\n##.#.#.####\n...#.#.#..#\n##.#.#.#.#.\n##.#.#.#.##\n...#.#.#.#.\n##.#.#.#..#\n#.##.##..##",
+   "conflicts": 6474258,
+   "stand": "2026-12-08 15:14"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 11,
+   "loeser": "cpsat_lin2",
+   "seed": 0,
+   "tlim": 600,
+   "status": "FEASIBLE",
+   "proven": false,
+   "value": 64,
+   "bound": 72.0,
+   "seconds": 600.013,
+   "events": [
+    [
+     0.201,
+     56
+    ],
+    [
+     0.272,
+     59
+    ],
+    [
+     1.718,
+     60
+    ],
+    [
+     11.575,
+     61
+    ],
+    [
+     19.805,
+     62
+    ],
+    [
+     52.731,
+     63
+    ],
+    [
+     54.553,
+     64
+    ]
+   ],
+   "first_lit_s": 54.553,
+   "verified": true,
+   "grid": ".##.##.#.##\n#.#.#.##.##\n##..#......\n....#.##.##\n####.#.#.##\n#..#.#.#...\n.#.#.#.#.##\n##.#.#.#.##\n.#.#.#.#...\n#..#.#.#.##\n##..##.##.#",
+   "conflicts": 203296,
+   "stand": "2026-12-08 15:24"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 12,
+   "loeser": "highs",
+   "seed": 0,
+   "tlim": 600,
+   "status": "Time limit reached",
+   "proven": false,
+   "value": 76,
+   "bound": 84.0,
+   "seconds": 600.021,
+   "events": [
+    [
+     0.016,
+     0
+    ],
+    [
+     0.113,
+     75
+    ],
+    [
+     15.272,
+     76
+    ]
+   ],
+   "first_lit_s": 15.272,
+   "verified": true,
+   "grid": "##.##..##.##\n.#.#..#.#.#.\n#..#.##.#..#\n####.#..####\n.....#.#....\n####.#..####\n#..##.#.#..#\n.#....#.#.#.\n##.####.#.##\n...#....#...\n##.#.##.#.##\n#.##.##.##.#",
+   "nodes": 156939,
+   "stand": "2026-12-08 15:34"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 12,
+   "loeser": "cpsat",
+   "seed": 0,
+   "tlim": 600,
+   "status": "FEASIBLE",
+   "proven": false,
+   "value": 76,
+   "bound": 144.0,
+   "seconds": 600.025,
+   "events": [
+    [
+     0.028,
+     59
+    ],
+    [
+     0.031,
+     63
+    ],
+    [
+     0.049,
+     65
+    ],
+    [
+     0.128,
+     66
+    ],
+    [
+     0.132,
+     68
+    ],
+    [
+     0.212,
+     69
+    ],
+    [
+     0.275,
+     71
+    ],
+    [
+     0.797,
+     72
+    ],
+    [
+     0.806,
+     73
+    ],
+    [
+     1.173,
+     74
+    ],
+    [
+     9.793,
+     75
+    ],
+    [
+     23.237,
+     76
+    ]
+   ],
+   "first_lit_s": 23.237,
+   "verified": true,
+   "grid": "#.##.##.#.##\n##.#.#.##.##\n...#.#......\n##.#..######\n#.#.#.#....#\n..#.#.#.###.\n.##.#.##.#..\n#...#......#\n####.#######\n...#.#......\n##.#.#.#####\n#.##.##.#..#",
+   "conflicts": 7373272,
+   "stand": "2026-12-08 15:44"
+  },
+  {
+   "kind": "loeser",
+   "variant": "A",
+   "n": 12,
+   "loeser": "cpsat_lin2",
+   "seed": 0,
+   "tlim": 600,
+   "status": "FEASIBLE",
+   "proven": false,
+   "value": 75,
+   "bound": 86.0,
+   "seconds": 600.008,
+   "events": [
+    [
+     0.454,
+     65
+    ],
+    [
+     0.691,
+     66
+    ],
+    [
+     1.564,
+     67
+    ],
+    [
+     4.309,
+     68
+    ],
+    [
+     4.844,
+     69
+    ],
+    [
+     10.102,
+     70
+    ],
+    [
+     15.444,
+     71
+    ],
+    [
+     56.777,
+     72
+    ],
+    [
+     73.456,
+     73
+    ],
+    [
+     113.138,
+     74
+    ],
+    [
+     579.017,
+     75
+    ]
+   ],
+   "first_lit_s": null,
+   "verified": true,
+   "grid": "##..##.##.##\n#..#.#.##.##\n.#.#.#......\n##.#.#.#####\n...#.#.#...#\n####.#.#.##.\n#...##.#.#..\n..#....#...#\n.######.####\n......#.#...\n#.###.#.#.##\n##.#.##.##.#",
+   "conflicts": 166562,
+   "stand": "2026-12-08 15:54"
+  },
+  {
+   "kind": "loeser",
+   "variant": "B",
+   "n": 4,
+   "loeser": "highs",
+   "seed": 0,
+   "tlim": 170,
+   "status": "Optimal",
+   "proven": true,
+   "value": 12,
+   "bound": 12.0,
+   "seconds": 0.011,
+   "events": [
+    [
+     0.002,
+     0
+    ],
+    [
+     0.011,
+     12
+    ]
+   ],
+   "first_lit_s": null,
+   "verified": true,
+   "grid": "####\n#..#\n#..#\n####",
+   "nodes": 1,
+   "stand": "2026-12-08 13:50"
+  },
+  {
+   "kind": "loeser",
+   "variant": "B",
+   "n": 4,
+   "loeser": "cpsat",
+   "seed": 0,
+   "tlim": 170,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 12,
+   "bound": 12.0,
+   "seconds": 0.004,
+   "events": [
+    [
+     0.003,
+     12
+    ]
+   ],
+   "first_lit_s": null,
+   "verified": true,
+   "grid": "####\n#..#\n#..#\n####",
+   "conflicts": 27,
+   "stand": "2026-12-08 13:50"
+  },
+  {
+   "kind": "loeser",
+   "variant": "B",
+   "n": 4,
+   "loeser": "cpsat_lin2",
+   "seed": 0,
+   "tlim": 170,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 12,
+   "bound": 12.0,
+   "seconds": 0.004,
+   "events": [
+    [
+     0.003,
+     12
+    ]
+   ],
+   "first_lit_s": null,
+   "verified": true,
+   "grid": "####\n#..#\n#..#\n####",
+   "conflicts": 2,
+   "stand": "2026-12-08 13:50"
+  },
+  {
+   "kind": "loeser",
+   "variant": "B",
+   "n": 5,
+   "loeser": "highs",
+   "seed": 0,
+   "tlim": 170,
+   "status": "Optimal",
+   "proven": true,
+   "value": 16,
+   "bound": 16.0,
+   "seconds": 0.053,
+   "events": [
+    [
+     0.003,
+     0
+    ],
+    [
+     0.015,
+     16
+    ]
+   ],
+   "first_lit_s": null,
+   "verified": true,
+   "grid": "##.##\n##.##\n.....\n##.##\n##.##",
+   "nodes": 1,
+   "stand": "2026-12-08 13:50"
+  },
+  {
+   "kind": "loeser",
+   "variant": "B",
+   "n": 5,
+   "loeser": "cpsat",
+   "seed": 0,
+   "tlim": 170,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 16,
+   "bound": 16.0,
+   "seconds": 0.01,
+   "events": [
+    [
+     0.005,
+     16
+    ]
+   ],
+   "first_lit_s": null,
+   "verified": true,
+   "grid": "##.##\n##.##\n.....\n##.##\n##.##",
+   "conflicts": 521,
+   "stand": "2026-12-08 13:50"
+  },
+  {
+   "kind": "loeser",
+   "variant": "B",
+   "n": 5,
+   "loeser": "cpsat_lin2",
+   "seed": 0,
+   "tlim": 170,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 16,
+   "bound": 16.0,
+   "seconds": 0.016,
+   "events": [
+    [
+     0.011,
+     16
+    ]
+   ],
+   "first_lit_s": null,
+   "verified": true,
+   "grid": "##.##\n##.##\n.....\n##.##\n##.##",
+   "conflicts": 44,
+   "stand": "2026-12-08 13:50"
+  },
+  {
+   "kind": "loeser",
+   "variant": "B",
+   "n": 6,
+   "loeser": "highs",
+   "seed": 0,
+   "tlim": 170,
+   "status": "Optimal",
+   "proven": true,
+   "value": 24,
+   "bound": 24.0,
+   "seconds": 0.044,
+   "events": [
+    [
+     0.004,
+     0
+    ],
+    [
+     0.013,
+     24
+    ]
+   ],
+   "first_lit_s": null,
+   "verified": true,
+   "grid": "######\n#....#\n#.##.#\n#.##.#\n#....#\n######",
+   "nodes": 1,
+   "stand": "2026-12-08 13:50"
+  },
+  {
+   "kind": "loeser",
+   "variant": "B",
+   "n": 6,
+   "loeser": "cpsat",
+   "seed": 0,
+   "tlim": 170,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 24,
+   "bound": 24.0,
+   "seconds": 0.042,
+   "events": [
+    [
+     0.007,
+     24
+    ]
+   ],
+   "first_lit_s": null,
+   "verified": true,
+   "grid": "######\n#....#\n#.##.#\n#.##.#\n#....#\n######",
+   "conflicts": 2458,
+   "stand": "2026-12-08 13:50"
+  },
+  {
+   "kind": "loeser",
+   "variant": "B",
+   "n": 6,
+   "loeser": "cpsat_lin2",
+   "seed": 0,
+   "tlim": 170,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 24,
+   "bound": 24.0,
+   "seconds": 0.014,
+   "events": [
+    [
+     0.009,
+     24
+    ]
+   ],
+   "first_lit_s": null,
+   "verified": true,
+   "grid": "######\n#....#\n#.##.#\n#.##.#\n#....#\n######",
+   "conflicts": 10,
+   "stand": "2026-12-08 13:50"
+  },
+  {
+   "kind": "loeser",
+   "variant": "B",
+   "n": 7,
+   "loeser": "highs",
+   "seed": 0,
+   "tlim": 170,
+   "status": "Optimal",
+   "proven": true,
+   "value": 30,
+   "bound": 30.0,
+   "seconds": 0.827,
+   "events": [
+    [
+     0.007,
+     0
+    ],
+    [
+     0.018,
+     29
+    ],
+    [
+     0.407,
+     30
+    ]
+   ],
+   "first_lit_s": null,
+   "verified": true,
+   "grid": "#######\n#.....#\n#.##..#\n#.#.#.#\n#..##.#\n#.....#\n#######",
+   "nodes": 80,
+   "stand": "2026-12-08 13:50"
+  },
+  {
+   "kind": "loeser",
+   "variant": "B",
+   "n": 7,
+   "loeser": "cpsat",
+   "seed": 0,
+   "tlim": 170,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 30,
+   "bound": 30.0,
+   "seconds": 1.088,
+   "events": [
+    [
+     0.013,
+     29
+    ],
+    [
+     0.333,
+     30
+    ]
+   ],
+   "first_lit_s": null,
+   "verified": true,
+   "grid": "####.##\n#..#.##\n#..#...\n####.##\n....#.#\n##.#..#\n##.####",
+   "conflicts": 47121,
+   "stand": "2026-12-08 13:50"
+  },
+  {
+   "kind": "loeser",
+   "variant": "B",
+   "n": 7,
+   "loeser": "cpsat_lin2",
+   "seed": 0,
+   "tlim": 170,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 30,
+   "bound": 30.0,
+   "seconds": 0.136,
+   "events": [
+    [
+     0.012,
+     29
+    ],
+    [
+     0.036,
+     30
+    ]
+   ],
+   "first_lit_s": null,
+   "verified": true,
+   "grid": "#######\n#.....#\n#..##.#\n#.#.#.#\n#.##..#\n#.....#\n#######",
+   "conflicts": 216,
+   "stand": "2026-12-08 13:50"
+  },
+  {
+   "kind": "loeser",
+   "variant": "B",
+   "n": 8,
+   "loeser": "highs",
+   "seed": 0,
+   "tlim": 170,
+   "status": "Optimal",
+   "proven": true,
+   "value": 40,
+   "bound": 40.0,
+   "seconds": 0.77,
+   "events": [
+    [
+     0.007,
+     0
+    ],
+    [
+     0.03,
+     40
+    ]
+   ],
+   "first_lit_s": null,
+   "verified": true,
+   "grid": "########\n#......#\n#.####.#\n#.#..#.#\n#.#..#.#\n#.####.#\n#......#\n########",
+   "nodes": 21,
+   "stand": "2026-12-08 13:50"
+  },
+  {
+   "kind": "loeser",
+   "variant": "B",
+   "n": 8,
+   "loeser": "cpsat",
+   "seed": 0,
+   "tlim": 170,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 40,
+   "bound": 40.0,
+   "seconds": 13.415,
+   "events": [
+    [
+     0.015,
+     33
+    ],
+    [
+     0.017,
+     34
+    ],
+    [
+     0.023,
+     35
+    ],
+    [
+     0.058,
+     36
+    ],
+    [
+     0.13,
+     37
+    ],
+    [
+     0.242,
+     38
+    ],
+    [
+     1.69,
+     40
+    ]
+   ],
+   "first_lit_s": null,
+   "verified": true,
+   "grid": "########\n#......#\n#.####.#\n#.#..#.#\n#.#..#.#\n#.####.#\n#......#\n########",
+   "conflicts": 376521,
+   "stand": "2026-12-08 13:50"
+  },
+  {
+   "kind": "loeser",
+   "variant": "B",
+   "n": 8,
+   "loeser": "cpsat_lin2",
+   "seed": 0,
+   "tlim": 170,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 40,
+   "bound": 40.0,
+   "seconds": 0.873,
+   "events": [
+    [
+     0.045,
+     30
+    ],
+    [
+     0.082,
+     34
+    ],
+    [
+     0.134,
+     35
+    ],
+    [
+     0.157,
+     38
+    ],
+    [
+     0.793,
+     40
+    ]
+   ],
+   "first_lit_s": null,
+   "verified": true,
+   "grid": "########\n#......#\n#.####.#\n#.#..#.#\n#.#..#.#\n#.####.#\n#......#\n########",
+   "conflicts": 1348,
+   "stand": "2026-12-08 13:50"
+  },
+  {
+   "kind": "loeser",
+   "variant": "B",
+   "n": 9,
+   "loeser": "highs",
+   "seed": 0,
+   "tlim": 300,
+   "status": "Optimal",
+   "proven": true,
+   "value": 48,
+   "bound": 48.0,
+   "seconds": 9.736,
+   "events": [
+    [
+     0.009,
+     0
+    ],
+    [
+     0.036,
+     48
+    ]
+   ],
+   "first_lit_s": null,
+   "verified": true,
+   "grid": ".########\n#.#.....#\n#...###.#\n####..#.#\n....#.#.#\n#####.#.#\n#....##.#\n#..#....#\n#########",
+   "nodes": 3458,
+   "stand": "2026-12-08 16:12"
+  },
+  {
+   "kind": "loeser",
+   "variant": "B",
+   "n": 9,
+   "loeser": "cpsat",
+   "seed": 0,
+   "tlim": 300,
+   "status": "FEASIBLE",
+   "proven": false,
+   "value": 48,
+   "bound": 81.0,
+   "seconds": 300.132,
+   "events": [
+    [
+     0.02,
+     46
+    ],
+    [
+     0.101,
+     47
+    ],
+    [
+     0.181,
+     48
+    ]
+   ],
+   "first_lit_s": null,
+   "verified": true,
+   "grid": "######.##\n#....#.##\n#.##.#...\n#.##.####\n#.......#\n#.#####.#\n#.#...#.#\n#..#.#..#\n####.####",
+   "conflicts": 5546723,
+   "stand": "2026-12-08 16:18"
+  },
+  {
+   "kind": "loeser",
+   "variant": "B",
+   "n": 9,
+   "loeser": "cpsat_lin2",
+   "seed": 0,
+   "tlim": 300,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 48,
+   "bound": 48.0,
+   "seconds": 7.145,
+   "events": [
+    [
+     0.022,
+     47
+    ],
+    [
+     0.74,
+     48
+    ]
+   ],
+   "first_lit_s": null,
+   "verified": true,
+   "grid": "##.######\n##.#....#\n...#.##.#\n##.##.#.#\n#.#...#.#\n#.#.##.##\n#.##.#...\n#....#.##\n######.##",
+   "conflicts": 8665,
+   "stand": "2026-12-08 16:18"
+  },
+  {
+   "kind": "loeser",
+   "variant": "B",
+   "n": 10,
+   "loeser": "highs",
+   "seed": 0,
+   "tlim": 300,
+   "status": "Optimal",
+   "proven": true,
+   "value": 60,
+   "bound": 60.0,
+   "seconds": 11.908,
+   "events": [
+    [
+     0.007,
+     0
+    ],
+    [
+     0.028,
+     60
+    ]
+   ],
+   "first_lit_s": null,
+   "verified": true,
+   "grid": "##########\n#........#\n#.######.#\n#.#....#.#\n#.#.##.#.#\n#.#.##.#.#\n#.#....#.#\n#.######.#\n#........#\n##########",
+   "nodes": 3059,
+   "stand": "2026-12-08 16:18"
+  },
+  {
+   "kind": "loeser",
+   "variant": "B",
+   "n": 10,
+   "loeser": "cpsat",
+   "seed": 0,
+   "tlim": 300,
+   "status": "FEASIBLE",
+   "proven": false,
+   "value": 60,
+   "bound": 100.0,
+   "seconds": 300.007,
+   "events": [
+    [
+     0.02,
+     44
+    ],
+    [
+     0.021,
+     49
+    ],
+    [
+     0.032,
+     50
+    ],
+    [
+     0.086,
+     51
+    ],
+    [
+     0.094,
+     52
+    ],
+    [
+     0.16,
+     53
+    ],
+    [
+     0.165,
+     54
+    ],
+    [
+     0.304,
+     55
+    ],
+    [
+     1.164,
+     56
+    ],
+    [
+     28.234,
+     57
+    ],
+    [
+     28.243,
+     58
+    ],
+    [
+     174.348,
+     59
+    ],
+    [
+     181.211,
+     60
+    ]
+   ],
+   "first_lit_s": null,
+   "verified": true,
+   "grid": "##########\n#........#\n#.######.#\n#.#....#.#\n#.#.##.#.#\n#.#.##.#.#\n#.#....#.#\n#.######.#\n#........#\n##########",
+   "conflicts": 4967332,
+   "stand": "2026-12-08 16:23"
+  },
+  {
+   "kind": "loeser",
+   "variant": "B",
+   "n": 10,
+   "loeser": "cpsat_lin2",
+   "seed": 0,
+   "tlim": 300,
+   "status": "OPTIMAL",
+   "proven": true,
+   "value": 60,
+   "bound": 60.0,
+   "seconds": 30.295,
+   "events": [
+    [
+     0.027,
+     58
+    ],
+    [
+     20.902,
+     59
+    ],
+    [
+     24.147,
+     60
+    ]
+   ],
+   "first_lit_s": null,
+   "verified": true,
+   "grid": "##########\n#........#\n#.######.#\n#.#....#.#\n#.#.##.#.#\n#.#.##.#.#\n#.#....#.#\n#.######.#\n#........#\n##########",
+   "conflicts": 22953,
+   "stand": "2026-12-08 16:23"
+  }
+ ],
+ "sa": [
+  {
+   "variant": "A",
+   "n": 8,
+   "lam": 2,
+   "steps": 200000,
+   "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ],
+   "values": [
+    31,
+    31,
+    30,
+    29,
+    28,
+    32,
+    32,
+    0,
+    26,
+    27,
+    31,
+    28,
+    30,
+    30,
+    29,
+    31,
+    31,
+    31,
+    29,
+    31
+   ],
+   "none_count": 1,
+   "mean_all": 28.35,
+   "max": 32,
+   "hits": 0,
+   "literatur": 36,
+   "seconds_median": 0.74,
+   "verified": true
+  },
+  {
+   "variant": "A",
+   "n": 8,
+   "lam": 2,
+   "steps": 2000000,
+   "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ],
+   "values": [
+    34,
+    33,
+    33,
+    34,
+    33,
+    33,
+    35,
+    33,
+    32,
+    34,
+    34,
+    33,
+    33,
+    33,
+    31,
+    33,
+    33,
+    34,
+    33,
+    34
+   ],
+   "none_count": 0,
+   "mean_all": 33.25,
+   "max": 35,
+   "hits": 0,
+   "literatur": 36,
+   "seconds_median": 8.24,
+   "verified": true
+  },
+  {
+   "variant": "A",
+   "n": 9,
+   "lam": 2,
+   "steps": 200000,
+   "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ],
+   "values": [
+    38,
+    40,
+    38,
+    42,
+    40,
+    42,
+    0,
+    39,
+    0,
+    39,
+    37,
+    40,
+    41,
+    41,
+    0,
+    41,
+    37,
+    37,
+    42,
+    0
+   ],
+   "none_count": 4,
+   "mean_all": 31.7,
+   "max": 42,
+   "hits": 0,
+   "literatur": 43,
+   "seconds_median": 0.97,
+   "verified": true
+  },
+  {
+   "variant": "A",
+   "n": 9,
+   "lam": 2,
+   "steps": 2000000,
+   "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ],
+   "values": [
+    43,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    43,
+    42,
+    41,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    43,
+    42,
+    43,
+    41
+   ],
+   "none_count": 0,
+   "mean_all": 42.1,
+   "max": 43,
+   "hits": 4,
+   "literatur": 43,
+   "seconds_median": 8.35,
+   "verified": true
+  },
+  {
+   "variant": "A",
+   "n": 10,
+   "lam": 1,
+   "steps": 200000,
+   "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ],
+   "values": [
+    0,
+    52,
+    52,
+    53,
+    0,
+    0,
+    0,
+    52,
+    0,
+    52,
+    0,
+    0,
+    0,
+    0,
+    52,
+    0,
+    53,
+    0,
+    0,
+    52
+   ],
+   "none_count": 12,
+   "mean_all": 20.9,
+   "max": 53,
+   "hits": 0,
+   "literatur": 54,
+   "seconds_median": 0.84,
+   "verified": true
+  },
+  {
+   "variant": "A",
+   "n": 10,
+   "lam": 1,
+   "steps": 2000000,
+   "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ],
+   "values": [
+    54,
+    54,
+    54,
+    53,
+    53,
+    54,
+    53,
+    53,
+    53,
+    53,
+    54,
+    54,
+    53,
+    54,
+    53,
+    53,
+    53,
+    53,
+    53,
+    51
+   ],
+   "none_count": 0,
+   "mean_all": 53.25,
+   "max": 54,
+   "hits": 7,
+   "literatur": 54,
+   "seconds_median": 8.77,
+   "verified": true
+  },
+  {
+   "variant": "A",
+   "n": 10,
+   "lam": 2,
+   "steps": 200000,
+   "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ],
+   "values": [
+    51,
+    51,
+    0,
+    0,
+    50,
+    53,
+    0,
+    0,
+    0,
+    0,
+    52,
+    51,
+    0,
+    51,
+    47,
+    0,
+    0,
+    0,
+    0,
+    52
+   ],
+   "none_count": 11,
+   "mean_all": 22.9,
+   "max": 53,
+   "hits": 0,
+   "literatur": 54,
+   "seconds_median": 0.74,
+   "verified": true
+  },
+  {
+   "variant": "A",
+   "n": 10,
+   "lam": 2,
+   "steps": 2000000,
+   "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ],
+   "values": [
+    52,
+    53,
+    54,
+    54,
+    54,
+    53,
+    53,
+    52,
+    54,
+    53,
+    52,
+    52,
+    52,
+    54,
+    52,
+    54,
+    52,
+    53,
+    52,
+    54
+   ],
+   "none_count": 0,
+   "mean_all": 52.95,
+   "max": 54,
+   "hits": 7,
+   "literatur": 54,
+   "seconds_median": 8.38,
+   "verified": true
+  },
+  {
+   "variant": "A",
+   "n": 10,
+   "lam": 2,
+   "steps": 10000000,
+   "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105
+   ],
+   "values": [
+    54,
+    53,
+    53,
+    54,
+    53,
+    54
+   ],
+   "none_count": 0,
+   "mean_all": 53.5,
+   "max": 54,
+   "hits": 3,
+   "literatur": 54,
+   "seconds_median": 45.1,
+   "verified": true
+  },
+  {
+   "variant": "A",
+   "n": 10,
+   "lam": 3,
+   "steps": 200000,
+   "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ],
+   "values": [
+    51,
+    0,
+    48,
+    52,
+    49,
+    47,
+    44,
+    49,
+    44,
+    47,
+    44,
+    0,
+    50,
+    48,
+    0,
+    0,
+    48,
+    36,
+    0,
+    47
+   ],
+   "none_count": 5,
+   "mean_all": 35.2,
+   "max": 52,
+   "hits": 0,
+   "literatur": 54,
+   "seconds_median": 0.92,
+   "verified": true
+  },
+  {
+   "variant": "A",
+   "n": 10,
+   "lam": 3,
+   "steps": 2000000,
+   "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ],
+   "values": [
+    51,
+    53,
+    51,
+    52,
+    49,
+    49,
+    51,
+    52,
+    53,
+    51,
+    52,
+    50,
+    53,
+    50,
+    51,
+    52,
+    51,
+    53,
+    50,
+    52
+   ],
+   "none_count": 0,
+   "mean_all": 51.3,
+   "max": 53,
+   "hits": 0,
+   "literatur": 54,
+   "seconds_median": 9.28,
+   "verified": true
+  },
+  {
+   "variant": "A",
+   "n": 11,
+   "lam": 2,
+   "steps": 200000,
+   "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ],
+   "values": [
+    0,
+    0,
+    57,
+    0,
+    0,
+    59,
+    54,
+    0,
+    0,
+    53,
+    0,
+    57,
+    0,
+    0,
+    60,
+    0,
+    0,
+    0,
+    60,
+    57
+   ],
+   "none_count": 12,
+   "mean_all": 22.85,
+   "max": 60,
+   "hits": 0,
+   "literatur": 64,
+   "seconds_median": 0.99,
+   "verified": true
+  },
+  {
+   "variant": "A",
+   "n": 11,
+   "lam": 2,
+   "steps": 2000000,
+   "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ],
+   "values": [
+    60,
+    62,
+    61,
+    57,
+    62,
+    59,
+    60,
+    60,
+    62,
+    58,
+    55,
+    61,
+    60,
+    58,
+    60,
+    55,
+    61,
+    59,
+    60,
+    61
+   ],
+   "none_count": 0,
+   "mean_all": 59.55,
+   "max": 62,
+   "hits": 0,
+   "literatur": 64,
+   "seconds_median": 8.39,
+   "verified": true
+  },
+  {
+   "variant": "A",
+   "n": 12,
+   "lam": 1,
+   "steps": 200000,
+   "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ],
+   "values": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "none_count": 20,
+   "mean_all": 0.0,
+   "max": 0,
+   "hits": 0,
+   "literatur": 76,
+   "seconds_median": 0.9,
+   "verified": true
+  },
+  {
+   "variant": "A",
+   "n": 12,
+   "lam": 1,
+   "steps": 2000000,
+   "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ],
+   "values": [
+    0,
+    74,
+    73,
+    74,
+    0,
+    73,
+    74,
+    0,
+    0,
+    73,
+    0,
+    0,
+    0,
+    71,
+    74,
+    74,
+    0,
+    0,
+    72,
+    0
+   ],
+   "none_count": 10,
+   "mean_all": 36.6,
+   "max": 74,
+   "hits": 0,
+   "literatur": 76,
+   "seconds_median": 8.64,
+   "verified": true
+  },
+  {
+   "variant": "A",
+   "n": 12,
+   "lam": 2,
+   "steps": 200000,
+   "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ],
+   "values": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    72,
+    70,
+    0,
+    0,
+    0,
+    0,
+    0,
+    70,
+    71,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "none_count": 16,
+   "mean_all": 14.15,
+   "max": 72,
+   "hits": 0,
+   "literatur": 76,
+   "seconds_median": 0.91,
+   "verified": true
+  },
+  {
+   "variant": "A",
+   "n": 12,
+   "lam": 2,
+   "steps": 2000000,
+   "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ],
+   "values": [
+    74,
+    70,
+    73,
+    73,
+    67,
+    70,
+    71,
+    73,
+    69,
+    73,
+    71,
+    73,
+    70,
+    71,
+    75,
+    73,
+    71,
+    72,
+    69,
+    74
+   ],
+   "none_count": 0,
+   "mean_all": 71.6,
+   "max": 75,
+   "hits": 0,
+   "literatur": 76,
+   "seconds_median": 9.88,
+   "verified": true
+  },
+  {
+   "variant": "A",
+   "n": 12,
+   "lam": 2,
+   "steps": 10000000,
+   "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105
+   ],
+   "values": [
+    74,
+    75,
+    74,
+    72,
+    74,
+    74
+   ],
+   "none_count": 0,
+   "mean_all": 73.833,
+   "max": 75,
+   "hits": 0,
+   "literatur": 76,
+   "seconds_median": 46.24,
+   "verified": true
+  },
+  {
+   "variant": "A",
+   "n": 12,
+   "lam": 3,
+   "steps": 200000,
+   "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ],
+   "values": [
+    0,
+    0,
+    0,
+    0,
+    71,
+    0,
+    0,
+    65,
+    0,
+    65,
+    67,
+    0,
+    0,
+    0,
+    0,
+    0,
+    68,
+    0,
+    0,
+    0
+   ],
+   "none_count": 15,
+   "mean_all": 16.8,
+   "max": 71,
+   "hits": 0,
+   "literatur": 76,
+   "seconds_median": 0.92,
+   "verified": true
+  },
+  {
+   "variant": "A",
+   "n": 12,
+   "lam": 3,
+   "steps": 2000000,
+   "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ],
+   "values": [
+    71,
+    68,
+    69,
+    73,
+    71,
+    72,
+    71,
+    74,
+    71,
+    72,
+    70,
+    73,
+    73,
+    68,
+    73,
+    72,
+    67,
+    67,
+    68,
+    71
+   ],
+   "none_count": 0,
+   "mean_all": 70.7,
+   "max": 74,
+   "hits": 0,
+   "literatur": 76,
+   "seconds_median": 9.07,
+   "verified": true
+  },
+  {
+   "variant": "B",
+   "n": 9,
+   "lam": 2,
+   "steps": 2000000,
+   "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ],
+   "values": [
+    47,
+    47,
+    48,
+    48,
+    48,
+    48,
+    47,
+    48,
+    48,
+    48,
+    48,
+    48,
+    48,
+    47,
+    47,
+    48,
+    47,
+    48,
+    48,
+    47
+   ],
+   "none_count": 0,
+   "mean_all": 47.65,
+   "max": 48,
+   "hits": null,
+   "literatur": null,
+   "seconds_median": 8.02,
+   "verified": true
+  },
+  {
+   "variant": "B",
+   "n": 10,
+   "lam": 2,
+   "steps": 2000000,
+   "seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119
+   ],
+   "values": [
+    56,
+    57,
+    55,
+    55,
+    58,
+    55,
+    57,
+    55,
+    56,
+    56,
+    54,
+    56,
+    58,
+    55,
+    56,
+    57,
+    56,
+    56,
+    56,
+    57
+   ],
+   "none_count": 0,
+   "mean_all": 56.05,
+   "max": 58,
+   "hits": null,
+   "literatur": null,
+   "seconds_median": 6.91,
+   "verified": true
+  }
+ ]
+}
