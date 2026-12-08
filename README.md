@@ -1,6 +1,6 @@
 # Muster suchen: Still Life maximaler Dichte – Streamlit-Demo
 
-App-Adresse (nach dem Deploy): `sebastianhanisch-still-life-demo.streamlit.app`. Repo: `github.com/sebastianhanisch-net/still-life-demo`.
+**[→ Demo live ausprobieren](https://sebastianhanisch-still-life-demo.streamlit.app/)**. Repo: `github.com/sebastianhanisch-net/still-life-demo`.
 
 Stück der Reihe „Zellularautomaten“ in der „Konzepte“-Linie der Website „Sebastian Hanisch – Operations Research und Machine Learning“. Es setzt die Lebensspiel-Regel (B3/S23) voraus und fragt nach ihren **Fixpunkten**: ein **Stillleben (englisch Still Life)** ist ein Muster, das sich im nächsten Schritt nicht ändert. Gesucht ist auf dem n × n-Brett das Muster mit den meisten lebenden Zellen. Das Vehikel ist die Suche selbst: eine exakte Zeilen-Dynamische-Programmierung, zwei Löser (HiGHS, CP-SAT) und eine Lokalsuche (Simulated Annealing).
 
